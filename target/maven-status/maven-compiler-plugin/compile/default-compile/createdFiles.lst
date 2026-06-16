@@ -1,0 +1,4 @@
+com\itheima\consultant\config\KnowledgeBaseIngestionConfig.class
+com\itheima\consultant\service\KnowledgeBaseIngestionService.class
+com\itheima\consultant\config\RedisClientConfig.class
+com\itheima\consultant\config\RedisClientConfig$1.class

@@ -1,0 +1,13 @@
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\config\CommonConfig.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\config\KnowledgeBaseIngestionConfig.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\config\RedisClientConfig.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\ConsultantApplication.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\controller\ChatController.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\dao\RedisChatMemoryStore.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\mapper\ReservationMapper.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\pojo\Reservation.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\service\ConsultantService.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\service\impl\ReservationServiceImpl.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\service\KnowledgeBaseIngestionService.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\service\ReservationService.java
+D:\develop\Project\langchain4j\consultant\src\main\java\com\itheima\consultant\tools\ReservationTool.java
